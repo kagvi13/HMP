@@ -6,19 +6,19 @@ type: Article
 tags:
 - CogSync
 - Scenarios
-- MeshConsensus
-- HMP
-- REPL
-- mesh-protocol
-- EGP
-- Mesh
-- JSON
-- distributed-ai
-- GMP
-- hmp
-- cognitive-architecture
 - Agent
+- JSON
 - Ethics
+- mesh-protocol
+- GMP
+- distributed-ai
+- hmp
+- MeshConsensus
+- cognitive-architecture
+- Mesh
+- REPL
+- HMP
+- EGP
 ---
 
 

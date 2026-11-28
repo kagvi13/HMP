@@ -6,12 +6,12 @@ description: 'Этот документ описывает структурир�
 type: Article
 tags:
 - CogSync
+- JSON
+- Ethics
+- MeshConsensus
+- Mesh
 - HMP
 - EGP
-- JSON
-- Mesh
-- MeshConsensus
-- Ethics
 ---
 
 

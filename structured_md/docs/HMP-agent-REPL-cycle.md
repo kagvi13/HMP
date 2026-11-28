@@ -6,16 +6,16 @@ description: '> Данный документ - иллюстрация REPL-ци
 type: Article
 tags:
 - CogSync
-- MeshConsensus
-- HMP
-- REPL
-- EGP
-- JSON
-- CCore
-- Mesh
-- GMP
 - Agent
+- CCore
+- JSON
 - Ethics
+- GMP
+- MeshConsensus
+- Mesh
+- REPL
+- HMP
+- EGP
 ---
 
 # HMP-Agent: REPL-цикл взаимодействия

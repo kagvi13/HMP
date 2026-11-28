@@ -7,11 +7,11 @@ type: Article
 tags:
 - CogSync
 - Scenarios
-- HMP
-- EGP
+- Agent
 - JSON
 - Mesh
-- Agent
+- HMP
+- EGP
 ---
 
 ## HMP ↔ OpenCog Hyperon Integration Strategy

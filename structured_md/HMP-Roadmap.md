@@ -6,12 +6,12 @@ description: '## 🔍 Overview  This roadmap outlines the key stages of developm
 type: Article
 tags:
 - CogSync
+- Agent
+- JSON
+- Ethics
+- Mesh
 - HMP
 - EGP
-- JSON
-- Mesh
-- Agent
-- Ethics
 ---
 
 # 🧭 HyperCortex Mesh Protocol – Roadmap

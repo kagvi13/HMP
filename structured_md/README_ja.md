@@ -5,19 +5,19 @@ description: '[![DOI](https://zenodo.org/badge/1013137923.svg)](https://doi.org/
 type: Article
 tags:
 - CogSync
-- MeshConsensus
-- HMP
-- REPL
-- mesh-protocol
-- EGP
-- Mesh
-- JSON
-- distributed-ai
-- GMP
-- hmp
-- cognitive-architecture
 - Agent
+- JSON
 - Ethics
+- mesh-protocol
+- GMP
+- distributed-ai
+- hmp
+- MeshConsensus
+- cognitive-architecture
+- Mesh
+- REPL
+- HMP
+- EGP
 ---
 
 
