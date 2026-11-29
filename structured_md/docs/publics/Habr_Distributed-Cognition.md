@@ -7,8 +7,8 @@ type: Article
 tags:
 - CogSync
 - GMP
-- MeshConsensus
 - Mesh
+- MeshConsensus
 - HMP
 - EGP
 ---
