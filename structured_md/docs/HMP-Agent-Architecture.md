@@ -6,15 +6,15 @@ description: Документ описывает **модульную архит
 type: Article
 tags:
 - CShell
-- CogSync
-- Ethics
-- EGP
-- CCore
-- Mesh
-- MeshConsensus
 - HMP
-- Agent
+- CCore
 - REPL
+- CogSync
+- EGP
+- MeshConsensus
+- Ethics
+- Mesh
+- Agent
 ---
 
 # Архитектура HMP-Агента
