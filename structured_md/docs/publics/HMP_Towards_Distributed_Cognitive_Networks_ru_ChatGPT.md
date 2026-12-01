@@ -6,12 +6,12 @@ description: '> *Протокол и архитектура агентов, оп
   и совместная работа.*  ## Оглавление  * [Аннот...'
 type: Article
 tags:
+- CCore
+- Mesh
+- HMP
 - CShell
 - JSON
-- HMP
-- CCore
 - REPL
-- Mesh
 - Agent
 ---
 

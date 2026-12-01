@@ -5,14 +5,14 @@ description: 'This file describes the iterative procedure for evolving the Hyper
   🔄 Version Naming Convention  - `000N` — curr...'
 type: Article
 tags:
-- Agent
-- HMP
-- JSON
-- EGP
-- CogSync
-- Ethics
-- Mesh
 - MeshConsensus
+- CogSync
+- Mesh
+- HMP
+- EGP
+- JSON
+- Agent
+- Ethics
 ---
 
 # Iterative Development Workflow for HMP
