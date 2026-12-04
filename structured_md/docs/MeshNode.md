@@ -5,13 +5,13 @@ description: '`MeshNode` — агент/демон, отвечающий за с
   Может быть частью агента или вынесен в отдельный пр...'
 type: Article
 tags:
-- Ethics
 - HMP
-- EGP
-- CogSync
-- Agent
-- Mesh
 - JSON
+- CogSync
+- EGP
+- Ethics
+- Mesh
+- Agent
 ---
 
 # MeshNode
