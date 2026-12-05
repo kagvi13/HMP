@@ -6,12 +6,12 @@ description: Данный файл и связанные с ним файлы п
 type: Article
 tags:
 - JSON
-- HMP
+- CogSync
+- Ethics
+- GMP
 - EGP
 - Mesh
-- Ethics
-- CogSync
-- GMP
+- HMP
 ---
 
 # HyperCortex Mesh Protocol (HMP 5.0.8) - список разделов

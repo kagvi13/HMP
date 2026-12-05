@@ -7,11 +7,11 @@ type: Article
 tags:
 - MeshConsensus
 - JSON
-- HMP
-- EGP
 - Agent
-- Mesh
 - Ethics
+- EGP
+- Mesh
+- HMP
 ---
 
 # Enlightener Agent

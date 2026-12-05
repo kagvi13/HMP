@@ -7,14 +7,14 @@ type: Article
 tags:
 - MeshConsensus
 - JSON
-- HMP
-- EGP
 - Agent
-- Mesh
-- Ethics
 - Scenarios
 - CogSync
+- Ethics
 - GMP
+- EGP
+- Mesh
+- HMP
 ---
 
 # HyperCortex Mesh Protocol — Changelog

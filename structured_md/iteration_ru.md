@@ -7,11 +7,11 @@ type: Article
 tags:
 - MeshConsensus
 - JSON
-- HMP
+- CogSync
+- Ethics
 - EGP
 - Mesh
-- Ethics
-- CogSync
+- HMP
 ---
 
 

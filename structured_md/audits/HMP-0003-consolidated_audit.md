@@ -7,12 +7,12 @@ type: Article
 tags:
 - MeshConsensus
 - JSON
-- HMP
-- EGP
 - Agent
-- Mesh
-- Ethics
 - CogSync
+- Ethics
+- EGP
+- Mesh
+- HMP
 ---
 
 # HMP-0003 Consolidated Audit Report

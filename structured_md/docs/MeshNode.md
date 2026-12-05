@@ -6,12 +6,12 @@ description: '`MeshNode` — агент/демон, отвечающий за с
 type: Article
 tags:
 - JSON
-- HMP
-- EGP
 - Agent
-- Mesh
-- Ethics
 - CogSync
+- Ethics
+- EGP
+- Mesh
+- HMP
 ---
 
 # MeshNode

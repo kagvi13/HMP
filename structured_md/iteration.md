@@ -7,12 +7,12 @@ type: Article
 tags:
 - MeshConsensus
 - JSON
-- HMP
-- EGP
 - Agent
-- Mesh
-- Ethics
 - CogSync
+- Ethics
+- EGP
+- Mesh
+- HMP
 ---
 
 # Iterative Development Workflow for HMP

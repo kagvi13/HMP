@@ -7,15 +7,15 @@ type: Article
 tags:
 - MeshConsensus
 - JSON
-- CCore
-- HMP
-- EGP
 - Agent
 - REPL
-- Mesh
-- Ethics
 - CogSync
+- CCore
 - GMP
+- Ethics
+- EGP
+- Mesh
+- HMP
 ---
 
 # HMP-Agent: REPL-цикл взаимодействия
