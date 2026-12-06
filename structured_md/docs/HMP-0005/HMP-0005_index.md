@@ -5,13 +5,13 @@ description: Данный файл и связанные с ним файлы п
   Abstract, Scope & Non-Goals - [1. Overview](./H...
 type: Article
 tags:
-- Ethics
-- Mesh
-- CogSync
-- EGP
-- HMP
 - JSON
 - GMP
+- CogSync
+- EGP
+- Mesh
+- Ethics
+- HMP
 ---
 
 # HyperCortex Mesh Protocol (HMP 5.0.8) - список разделов

@@ -5,13 +5,13 @@ description: 'В HMP-протоколе предусмотрены два тип
 type: Article
 tags:
 - REPL
-- Mesh
-- CogSync
-- MeshConsensus
-- EGP
-- HMP
-- Agent
 - GMP
+- MeshConsensus
+- CogSync
+- EGP
+- Mesh
+- Agent
+- HMP
 ---
 
 

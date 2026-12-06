@@ -5,12 +5,12 @@ description: '> Почему современные агентные систе�
   Этот текст основан на спецификации [**...'
 type: Article
 tags:
-- Ethics
-- Mesh
-- CogSync
-- HMP
-- Agent
 - JSON
+- CogSync
+- Mesh
+- Agent
+- Ethics
+- HMP
 ---
 
 # Почему будущее ИИ-агентов — децентрализованные сети, а не оркестраторы
