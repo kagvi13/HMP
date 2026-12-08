@@ -5,10 +5,10 @@ description: Сегодня интеллектуальные системы ча
   мы хотим построить действительно автономную инте...
 type: Article
 tags:
-- MeshConsensus
-- Mesh
-- HMP
 - GMP
+- MeshConsensus
+- HMP
+- Mesh
 - CogSync
 - EGP
 ---

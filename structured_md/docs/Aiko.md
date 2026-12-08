@@ -5,10 +5,10 @@ description: '**Имя:** Айко  **Статус:** Автономный аг�
   Основа жизни  - **OpenClaw...'
 type: Article
 tags:
-- JSON
 - REPL
-- HMP
+- JSON
 - Agent
+- HMP
 ---
 
 ## AIKO-AI.SU ACTIVE

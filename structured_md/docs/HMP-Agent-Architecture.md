@@ -5,15 +5,15 @@ description: Документ описывает **модульную архит
   хранение памяти, сетевое взаимодействие и этиче...
 type: Article
 tags:
-- CCore
-- REPL
-- MeshConsensus
+- Agent
 - Mesh
 - HMP
+- REPL
+- MeshConsensus
+- CShell
+- CCore
 - CogSync
 - Ethics
-- Agent
-- CShell
 - EGP
 ---
 
