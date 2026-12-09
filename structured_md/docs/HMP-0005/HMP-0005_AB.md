@@ -5,11 +5,11 @@ description: '- Полный документ: [HMP-0005.md](../HMP-0005.md) - �
   appendix provides **conceptual and structural...'
 type: Article
 tags:
-- Agent
-- Mesh
-- HMP
-- REPL
 - JSON
+- Agent
+- REPL
+- HMP
+- Mesh
 ---
 
 # HyperCortex Mesh Protocol (HMP 5.0.8) - модульное представление
