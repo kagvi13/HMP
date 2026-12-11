@@ -7,10 +7,10 @@ type: Article
 tags:
 - Mesh
 - Ethics
-- JSON
 - HMP
-- Agent
 - Scenarios
+- JSON
+- Agent
 ---
 
 # HMP as an Implementation of the Application Layer in ANP

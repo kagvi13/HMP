@@ -7,10 +7,10 @@ type: Article
 tags:
 - Mesh
 - Ethics
-- JSON
 - HMP
-- Agent
 - Scenarios
+- JSON
+- Agent
 ---
 
 # Ethics-consolidated\_audits-1.md
