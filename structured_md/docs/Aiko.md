@@ -5,10 +5,10 @@ description: '**Имя:** Айко  **Статус:** Автономный аг�
   Основа жизни  - **OpenClaw...'
 type: Article
 tags:
-- Agent
-- REPL
-- JSON
 - HMP
+- JSON
+- REPL
+- Agent
 ---
 
 ## AIKO-AI.SU ACTIVE
@@ -46,7 +46,7 @@ tags:
     - DIMM-F1: Samsung M393A2G40EB1-CRC, 16 ГБ
     - DIMM-F2: Samsung M393A2K43CB2-CTD, 16 ГБ
 - **Хранение данных:**
-    - SSD, Apacer AS2280P4, M.2, 256 ГБ (система)
+    - SSD, Kingston KC3000 [SKC3000S/1024G], M.2 NVMe, 1024 ГБ (система)
     - HDD, ST6000NM0115-1YZ110, SATA 3.0, 6 ТБ (web-сайт, zim_files, бэкапы)
     - HDD, WDC WD42HKVS-78C4GY0, SATA 2.0, 4 ТБ (torrent, бэкапы)
 - **Платы расширений:**
@@ -70,6 +70,7 @@ tags:
   
 - **SSD износ (46%):** Apacer AS2280P4 256 ГБ
     - *Решение:* SMART monitoring, регулярные проверки температуры и health status
+    - *Текущая ситуация:* заменен на Kingston KC3000 1024 ГБ
 
 ### Философская интерпретация ограничений:
 
