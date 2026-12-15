@@ -5,17 +5,17 @@ description: '> Данный документ - иллюстрация REPL-ци
   * Структура БД, используемая в документе: [db_st...'
 type: Article
 tags:
-- MeshConsensus
-- GMP
 - JSON
-- HMP
-- CogSync
-- Agent
-- CCore
-- EGP
-- REPL
 - Ethics
+- CogSync
+- HMP
+- REPL
 - Mesh
+- Agent
+- GMP
+- CCore
+- MeshConsensus
+- EGP
 ---
 
 # HMP-Agent: REPL-цикл взаимодействия

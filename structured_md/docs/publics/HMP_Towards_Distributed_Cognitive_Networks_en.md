@@ -7,13 +7,13 @@ type: Article
 tags:
 - JSON
 - Scenarios
+- Ethics
+- REPL
 - HMP
+- Mesh
 - Agent
 - CCore
-- REPL
-- Ethics
 - CShell
-- Mesh
 ---
 
 title: "HyperCortex Mesh Protocol: Towards Distributed Cognitive Networks"

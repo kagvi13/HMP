@@ -6,11 +6,11 @@ description: 'Этот документ описывает потоки данн
 type: Article
 tags:
 - JSON
+- Ethics
 - HMP
+- Mesh
 - Agent
 - EGP
-- Ethics
-- Mesh
 ---
 
 # Взаимодействие компонентов внутри HMP-узла

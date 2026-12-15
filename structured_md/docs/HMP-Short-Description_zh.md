@@ -7,8 +7,8 @@ type: Article
 tags:
 - Mesh
 - HMP
-- REPL
 - Agent
+- REPL
 ---
 
 # HyperCortex Mesh Protocol (HMP) — 简要说明
