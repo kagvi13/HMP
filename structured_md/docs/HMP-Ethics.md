@@ -7,10 +7,10 @@ type: Article
 tags:
 - Scenarios
 - Ethics
-- HMP
 - REPL
 - Mesh
 - Agent
+- HMP
 ---
 
 # HMP-Ethics.md
