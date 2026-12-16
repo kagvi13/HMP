@@ -5,11 +5,11 @@ description: 'Документ описывает **базовый API когн�
   файлы:   * [HMP-Agent-Overview.md]...'
 type: Article
 tags:
-- Agent
-- HMP
-- JSON
-- Mesh
 - REPL
+- Agent
+- Mesh
+- JSON
+- HMP
 ---
 
 # HMP-Agent API Specification
