@@ -6,9 +6,9 @@ description: '**Имя:** Айко  **Статус:** Автономный аг�
 type: Article
 tags:
 - JSON
-- HMP
 - REPL
 - Agent
+- HMP
 ---
 
 ## AIKO-AI.SU ACTIVE
