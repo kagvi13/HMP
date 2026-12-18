@@ -5,9 +5,9 @@ description: '## 📘 Определение  **Агент-контейнер** 
   запросы, следит за состоянием и масшта...'
 type: Article
 tags:
+- Mesh
 - HMP
 - REPL
-- Mesh
 - Agent
 ---
 
