@@ -6,14 +6,14 @@ description: '- Полный документ: [HMP-0005.md](../HMP-0005.md) - �
 type: Article
 tags:
 - REPL
-- CogSync
-- JSON
-- HMP
-- Mesh
 - Agent
-- Ethics
 - EGP
+- JSON
 - GMP
+- CogSync
+- HMP
+- Ethics
+- Mesh
 ---
 
 # HyperCortex Mesh Protocol (HMP 5.0.8) - модульное представление

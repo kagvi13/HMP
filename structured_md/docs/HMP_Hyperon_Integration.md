@@ -5,13 +5,13 @@ description: '> **Status:** Draft – July 2025 > This document outlines the tec
   OpenCog Hyperon framework. This includes semanti...'
 type: Article
 tags:
-- Scenarios
-- CogSync
-- JSON
-- HMP
-- Mesh
 - Agent
 - EGP
+- JSON
+- CogSync
+- HMP
+- Mesh
+- Scenarios
 ---
 
 ## HMP ↔ OpenCog Hyperon Integration Strategy
