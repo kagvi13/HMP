@@ -6,10 +6,10 @@ description: 'Этот документ описывает потоки данн
 type: Article
 tags:
 - JSON
-- Agent
-- Ethics
 - HMP
 - Mesh
+- Agent
+- Ethics
 - EGP
 ---
 

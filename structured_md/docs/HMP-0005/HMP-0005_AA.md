@@ -5,15 +5,15 @@ description: '- Полный документ: [HMP-0005.md](../HMP-0005.md) - �
   Appendix A.1 — Minimal Valid HMP v5.0 Container  T...'
 type: Article
 tags:
-- GMP
-- JSON
-- Agent
-- CogSync
 - REPL
-- Ethics
+- CogSync
+- JSON
 - HMP
 - Mesh
+- Agent
+- Ethics
 - EGP
+- GMP
 ---
 
 # HyperCortex Mesh Protocol (HMP 5.0.8) - модульное представление
