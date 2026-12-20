@@ -5,14 +5,14 @@ description: '| Тип  | Название                        | Роль    
   | ---- | ------------------------------- |...'
 type: Article
 tags:
-- JSON
-- REPL
+- Agent
+- Mesh
 - HMP
 - CShell
-- Mesh
-- Ethics
-- Agent
 - CCore
+- Ethics
+- REPL
+- JSON
 ---
 
 

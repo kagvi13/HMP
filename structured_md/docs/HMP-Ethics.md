@@ -5,12 +5,12 @@ description: '## Ethical Scenarios for HyperCortex Mesh Protocol (HMP)  This doc
   cognitive meshes composed of autonomous intelli...'
 type: Article
 tags:
-- REPL
-- HMP
-- Scenarios
-- Mesh
-- Ethics
 - Agent
+- Mesh
+- HMP
+- Ethics
+- REPL
+- Scenarios
 ---
 
 # HMP-Ethics.md
