@@ -5,12 +5,12 @@ description: Данный файл и связанные с ним файлы п
   Abstract, Scope & Non-Goals - [1. Overview](./H...
 type: Article
 tags:
-- GMP
-- Ethics
-- Mesh
-- EGP
 - HMP
+- GMP
 - JSON
+- EGP
+- Mesh
+- Ethics
 - CogSync
 ---
 

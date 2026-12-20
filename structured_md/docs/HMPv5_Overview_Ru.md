@@ -5,11 +5,11 @@ description: '> Почему современные агентные систе�
   Этот текст основан на спецификации [**...'
 type: Article
 tags:
-- Ethics
-- Mesh
+- HMP
 - Agent
 - JSON
-- HMP
+- Mesh
+- Ethics
 - CogSync
 ---
 
