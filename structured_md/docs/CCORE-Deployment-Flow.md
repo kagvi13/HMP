@@ -7,8 +7,8 @@ type: Article
 tags:
 - Agent
 - HMP
-- CCore
 - REPL
+- CCore
 ---
 
 # 🛠️ Поток установки потомка на новом хосте (CCore Deployment Flow)
