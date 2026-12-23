@@ -6,12 +6,12 @@ description: '**Enlightener** — логический компонент HMP-у
 type: Article
 tags:
 - MeshConsensus
-- EGP
-- Ethics
 - Mesh
-- Agent
 - JSON
+- EGP
 - HMP
+- Agent
+- Ethics
 ---
 
 # Enlightener Agent

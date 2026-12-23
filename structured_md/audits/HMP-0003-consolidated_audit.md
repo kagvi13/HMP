@@ -6,13 +6,13 @@ description: Сводный аудит предложений по улучше�
 type: Article
 tags:
 - MeshConsensus
-- EGP
-- Ethics
 - Mesh
-- Agent
-- CogSync
 - JSON
+- EGP
 - HMP
+- Agent
+- Ethics
+- CogSync
 ---
 
 # HMP-0003 Consolidated Audit Report
