@@ -9,8 +9,8 @@ tags:
 - HMP
 - Agent
 - REPL
-- Scenarios
 - Mesh
+- Scenarios
 ---
 
 # HMP-Ethics.md

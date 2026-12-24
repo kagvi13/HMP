@@ -5,16 +5,16 @@ description: '## HMP-0005 (May 2026) — Core Specification v5.0.8  **Encryption
   hash is computed over the final serialized pa...'
 type: Article
 tags:
-- HMP
 - Ethics
-- EGP
+- HMP
 - MeshConsensus
-- JSON
 - Agent
-- Scenarios
-- CogSync
-- GMP
+- JSON
 - Mesh
+- GMP
+- CogSync
+- Scenarios
+- EGP
 ---
 
 # HyperCortex Mesh Protocol — Changelog

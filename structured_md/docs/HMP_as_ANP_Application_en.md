@@ -9,8 +9,8 @@ tags:
 - HMP
 - JSON
 - Agent
-- Scenarios
 - Mesh
+- Scenarios
 ---
 
 # HMP as an Implementation of the Application Layer in ANP

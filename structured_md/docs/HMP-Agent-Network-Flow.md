@@ -7,10 +7,10 @@ type: Article
 tags:
 - Ethics
 - HMP
-- EGP
 - JSON
 - Agent
 - Mesh
+- EGP
 ---
 
 # Взаимодействие компонентов внутри HMP-узла
