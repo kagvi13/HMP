@@ -6,10 +6,10 @@ description: 'Документ описывает **базовый API когн�
 type: Article
 tags:
 - HMP
-- JSON
-- Agent
 - REPL
 - Mesh
+- JSON
+- Agent
 ---
 
 # HMP-Agent API Specification

@@ -5,12 +5,12 @@ description: 'Запуск: `start_repl.bat` или `start_repl.sh`  Устан�
   этическая модель: `ethics.yml`  Проверка иниц...'
 type: Article
 tags:
-- Ethics
 - HMP
+- REPL
+- Ethics
+- Mesh
 - JSON
 - Agent
-- REPL
-- Mesh
 ---
 
 Запуск: `start_repl.bat` или `start_repl.sh`
