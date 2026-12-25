@@ -8,9 +8,9 @@ tags:
 - HMP
 - REPL
 - Ethics
-- Mesh
 - JSON
 - Agent
+- Mesh
 ---
 
 Запуск: `start_repl.bat` или `start_repl.sh`

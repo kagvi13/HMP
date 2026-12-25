@@ -8,11 +8,11 @@ type: Article
 tags:
 - HMP
 - REPL
-- CShell
-- Mesh
 - JSON
 - CCore
 - Agent
+- CShell
+- Mesh
 ---
 
 title: "HyperCortex Mesh Protocol: Децентрализованная архитектура для когнитивных агентов и обмена знаниями"

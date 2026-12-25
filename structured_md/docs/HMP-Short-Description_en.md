@@ -8,8 +8,8 @@ tags:
 - HMP
 - REPL
 - Ethics
-- Mesh
 - Agent
+- Mesh
 ---
 
 # HyperCortex Mesh Protocol (HMP) — Short Description

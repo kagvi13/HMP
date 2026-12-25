@@ -7,11 +7,11 @@ type: Article
 tags:
 - HMP
 - REPL
-- CShell
-- Mesh
 - JSON
 - CCore
 - Agent
+- CShell
+- Mesh
 ---
 
 title: "Протокол HyperCortex Mesh: К распределённым когнитивным сетям"

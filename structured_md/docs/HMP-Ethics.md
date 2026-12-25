@@ -6,11 +6,11 @@ description: '## Ethical Scenarios for HyperCortex Mesh Protocol (HMP)  This doc
 type: Article
 tags:
 - HMP
-- Scenarios
 - REPL
 - Ethics
-- Mesh
 - Agent
+- Scenarios
+- Mesh
 ---
 
 # HMP-Ethics.md

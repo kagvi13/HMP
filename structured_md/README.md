@@ -4,21 +4,21 @@ description: '[![DOI](https://zenodo.org/badge/1013137923.svg)](https://doi.org/
   [![GitHub release](https://img.shields.io/github/v/release/kagvi13/HMP)](https://github.com/kagvi13/HMP/relea...'
 type: Article
 tags:
-- HMP
-- EGP
-- CogSync
-- Scenarios
-- MeshConsensus
-- REPL
-- Ethics
-- hmp
 - GMP
-- mesh-protocol
-- distributed-ai
-- Mesh
-- JSON
+- HMP
+- hmp
+- REPL
 - cognitive-architecture
+- CogSync
+- Ethics
+- JSON
+- mesh-protocol
 - Agent
+- MeshConsensus
+- EGP
+- Scenarios
+- Mesh
+- distributed-ai
 ---
 
 

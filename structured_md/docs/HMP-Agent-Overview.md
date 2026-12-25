@@ -8,11 +8,11 @@ tags:
 - HMP
 - REPL
 - Ethics
-- CShell
-- Mesh
 - JSON
 - CCore
 - Agent
+- CShell
+- Mesh
 ---
 
 

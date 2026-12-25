@@ -7,9 +7,9 @@ type: Article
 tags:
 - HMP
 - REPL
-- Mesh
 - JSON
 - Agent
+- Mesh
 ---
 
 # HMP-Agent API Specification

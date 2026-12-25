@@ -8,8 +8,8 @@ tags:
 - HMP
 - REPL
 - Ethics
-- Mesh
 - Agent
+- Mesh
 ---
 
 # HMP-Agent-Enlightener.md
