@@ -6,12 +6,12 @@ description: 'This file describes the iterative procedure for evolving the Hyper
 type: Article
 tags:
 - HMP
-- Ethics
-- Mesh
 - CogSync
-- JSON
-- EGP
 - MeshConsensus
+- Mesh
+- EGP
+- Ethics
+- JSON
 - Agent
 ---
 

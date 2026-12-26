@@ -6,11 +6,11 @@ description: This document consolidates proposed improvements from multiple AI a
 type: Article
 tags:
 - HMP
-- Ethics
+- Scenarios
 - Mesh
 - JSON
-- Scenarios
 - Agent
+- Ethics
 ---
 
 # Ethics-consolidated\_audits-1.md

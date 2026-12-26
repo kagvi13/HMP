@@ -6,11 +6,11 @@ description: '## 🔍 Overview  This roadmap outlines the key stages of developm
 type: Article
 tags:
 - HMP
-- Ethics
-- Mesh
 - CogSync
-- JSON
 - EGP
+- Mesh
+- Ethics
+- JSON
 - Agent
 ---
 

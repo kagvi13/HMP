@@ -6,14 +6,14 @@ description: '## HMP-0005 (May 2026) — Core Specification v5.0.8  **Encryption
 type: Article
 tags:
 - HMP
-- Ethics
-- Mesh
+- Scenarios
 - CogSync
 - GMP
-- JSON
-- EGP
 - MeshConsensus
-- Scenarios
+- Mesh
+- EGP
+- Ethics
+- JSON
 - Agent
 ---
 

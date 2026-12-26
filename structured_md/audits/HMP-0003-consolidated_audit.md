@@ -6,12 +6,12 @@ description: Сводный аудит предложений по улучше�
 type: Article
 tags:
 - HMP
-- Ethics
-- Mesh
 - CogSync
-- JSON
-- EGP
 - MeshConsensus
+- Mesh
+- EGP
+- Ethics
+- JSON
 - Agent
 ---
 
