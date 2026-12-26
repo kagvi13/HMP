@@ -5,14 +5,14 @@ description: 'Спасибо за интерес к проекту HMP! Пока
   Mesh Protocol (HMP) — это не просто те...'
 type: Article
 tags:
-- REPL
-- CogSync
-- Mesh
 - HMP
-- CCore
-- JSON
-- Agent
 - Ethics
+- Mesh
+- CogSync
+- JSON
+- REPL
+- CCore
+- Agent
 ---
 
 # Участие в проекте HyperCortex Mesh Protocol (HMP)
