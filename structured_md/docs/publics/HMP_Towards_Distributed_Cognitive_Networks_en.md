@@ -5,14 +5,14 @@ description: '* [Abstract](#abstract) * [1. Introduction](#1-introduction) * [2.
   [3.1 Agent Types](#31-age...'
 type: Article
 tags:
-- JSON
 - REPL
-- Scenarios
-- CCore
-- HMP
-- Agent
-- CShell
 - Mesh
+- CShell
+- HMP
+- CCore
+- Scenarios
+- JSON
+- Agent
 - Ethics
 ---
 
