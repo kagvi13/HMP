@@ -6,10 +6,10 @@ description: Сегодня интеллектуальные системы ча
 type: Article
 tags:
 - HMP
-- MeshConsensus
 - EGP
-- GMP
+- MeshConsensus
 - CogSync
+- GMP
 - Mesh
 ---
 

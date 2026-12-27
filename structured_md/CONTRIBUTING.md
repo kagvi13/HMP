@@ -6,13 +6,13 @@ description: 'Спасибо за интерес к проекту HMP! Пока
 type: Article
 tags:
 - HMP
-- JSON
-- REPL
-- CCore
+- Agent
 - CogSync
 - Ethics
-- Agent
 - Mesh
+- CCore
+- REPL
+- JSON
 ---
 
 # Участие в проекте HyperCortex Mesh Protocol (HMP)

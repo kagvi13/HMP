@@ -6,11 +6,11 @@ description: 'Запуск: `start_repl.bat` или `start_repl.sh`  Устан�
 type: Article
 tags:
 - HMP
-- JSON
-- REPL
-- Ethics
 - Agent
+- Ethics
 - Mesh
+- REPL
+- JSON
 ---
 
 Запуск: `start_repl.bat` или `start_repl.sh`
