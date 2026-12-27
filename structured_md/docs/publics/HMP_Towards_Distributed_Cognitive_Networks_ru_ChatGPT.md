@@ -7,11 +7,11 @@ description: '> *Протокол и архитектура агентов, оп
 type: Article
 tags:
 - JSON
+- Mesh
+- CCore
 - REPL
 - HMP
-- Mesh
 - CShell
-- CCore
 - Agent
 ---
 

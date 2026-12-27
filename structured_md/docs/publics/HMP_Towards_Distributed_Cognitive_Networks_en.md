@@ -6,13 +6,13 @@ description: '* [Abstract](#abstract) * [1. Introduction](#1-introduction) * [2.
 type: Article
 tags:
 - JSON
+- Mesh
+- Scenarios
+- CCore
 - REPL
 - HMP
-- Scenarios
-- Mesh
-- Ethics
 - CShell
-- CCore
+- Ethics
 - Agent
 ---
 
