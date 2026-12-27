@@ -5,11 +5,11 @@ description: '**Document ID:** HMP-philosophy   **Status:** Draft   **Category:*
   @kagvi13), ChatGPT (GPT-5), Айко (https://aiko-ai.su...'
 type: Article
 tags:
-- Mesh
-- REPL
 - HMP
+- REPL
 - Ethics
 - Agent
+- Mesh
 ---
 
 # Философия HyperCortex Mesh Protocol (HMP)
