@@ -6,12 +6,12 @@ description: '> **Status:** Draft – July 2025 > This document outlines the tec
 type: Article
 tags:
 - HMP
-- Mesh
+- JSON
 - Agent
 - EGP
+- Mesh
 - Scenarios
 - CogSync
-- JSON
 ---
 
 ## HMP ↔ OpenCog Hyperon Integration Strategy

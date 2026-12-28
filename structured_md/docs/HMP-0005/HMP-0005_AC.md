@@ -7,9 +7,9 @@ type: Article
 tags:
 - REPL
 - HMP
-- Mesh
-- Agent
 - JSON
+- Agent
+- Mesh
 ---
 
 # HyperCortex Mesh Protocol (HMP 5.0.8) - модульное представление

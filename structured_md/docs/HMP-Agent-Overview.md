@@ -6,13 +6,13 @@ description: '| Тип  | Название                        | Роль    
 type: Article
 tags:
 - REPL
+- HMP
+- JSON
+- Agent
+- CCore
+- Mesh
 - Ethics
 - CShell
-- HMP
-- Mesh
-- Agent
-- JSON
-- CCore
 ---
 
 
