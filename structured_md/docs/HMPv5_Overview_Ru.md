@@ -6,10 +6,10 @@ description: '> Почему современные агентные систе�
 type: Article
 tags:
 - Ethics
-- Mesh
-- HMP
-- JSON
 - CogSync
+- Mesh
+- JSON
+- HMP
 - Agent
 ---
 

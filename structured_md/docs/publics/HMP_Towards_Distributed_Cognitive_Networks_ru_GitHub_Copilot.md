@@ -6,11 +6,11 @@ description: '* [Аннотация](#аннотация) * [1. Введение
 type: Article
 tags:
 - CShell
-- Mesh
 - REPL
-- HMP
+- Mesh
 - CCore
 - JSON
+- HMP
 - Agent
 ---
 

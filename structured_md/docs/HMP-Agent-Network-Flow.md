@@ -5,11 +5,11 @@ description: 'Этот документ описывает потоки данн
   [`MeshNode`](MeshN...'
 type: Article
 tags:
-- EGP
 - Ethics
 - Mesh
-- HMP
 - JSON
+- HMP
+- EGP
 - Agent
 ---
 
