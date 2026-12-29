@@ -5,15 +5,15 @@ description: '* [Abstract](#abstract) * [1. Introduction](#1-introduction) * [2.
   [3.1 Agent Types](#31-age...'
 type: Article
 tags:
-- Mesh
-- HMP
-- Agent
-- Ethics
-- REPL
-- JSON
 - Scenarios
-- CCore
+- Ethics
 - CShell
+- Mesh
+- REPL
+- HMP
+- CCore
+- JSON
+- Agent
 ---
 
 title: "HyperCortex Mesh Protocol: Towards Distributed Cognitive Networks"

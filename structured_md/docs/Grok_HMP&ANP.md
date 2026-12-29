@@ -7,9 +7,9 @@ type: Article
 tags:
 - Mesh
 - HMP
-- Agent
 - REPL
 - JSON
+- Agent
 ---
 
 # Grok (xAI): сравнительный анализ HMP и ANP (январь 2026)
