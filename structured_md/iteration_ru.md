@@ -5,13 +5,13 @@ description: 'Этот документ описывает структурир�
   🔄 Обозначения версий  - `000N` — номер...'
 type: Article
 tags:
+- Mesh
 - HMP
+- MeshConsensus
+- CogSync
+- Ethics
 - JSON
 - EGP
-- Mesh
-- MeshConsensus
-- Ethics
-- CogSync
 ---
 
 
