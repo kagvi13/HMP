@@ -1,5 +1,15 @@
 ---
 title: HyperCortex Mesh Protocol — Changelog
+<<<<<<< Updated upstream
+description: '## HMP-0005 (May 2026) — Core Specification v5.0.8  **Encryption and
+  payload integrity clarifications:**  * Clarified `head.payload_hash` semantics:   the
+  hash is computed over the final serialized pa...'
+type: Article
+tags:
+- Ethics
+- CogSync
+- Scenarios
+=======
 description: '## HMP-0005 (October 2025) — Core Specification v5.0  **Architecture:**
   * Formalized immutable container model with explicit proof chains. * Unified cognitive,
   container, and network layers into a sin...'
@@ -13,12 +23,118 @@ tags:
 - Scenarios
 - Ethics
 - Agent
+>>>>>>> Stashed changes
 - Mesh
 - JSON
+- MeshConsensus
+- HMP
+- EGP
+- GMP
+- Agent
 ---
 
 # HyperCortex Mesh Protocol — Changelog
 
+<<<<<<< Updated upstream
+## HMP-0005 (May 2026) — Core Specification v5.0.8
+
+**Encryption and payload integrity clarifications:**
+
+* Clarified `head.payload_hash` semantics:
+  the hash is computed over the final serialized payload representation
+  (including optional compression and encryption).
+
+* Unified `payload_hash` wording across Sections 3.3 and 3.9.
+
+* Refined hybrid-encryption processing terminology:
+  clarified usage of symmetric session keys and recipient encryption envelopes.
+
+* Clarified that `key_recipient` contains an encrypted symmetric session key
+  and may be transmitted openly alongside the container.
+
+* Improved wording for encrypted container verification and
+  store-and-forward propagation behavior.
+
+No semantic changes to the protocol model.  
+No wire-format changes.  
+Fully backward-compatible within the **5.0.x** series.
+
+---
+
+## HMP-0005 (May 2026) — Core Specification v5.0.7
+
+**Extended representations for `referenced-by.links`:**
+
+* **Section 12.3** — introduced an optional non-canonical compact representation for `referenced-by.links`.
+
+No semantic changes to the protocol model.  
+No changes to canonical container validation rules.  
+Fully backward-compatible within the **5.0.x** series.
+
+---
+
+## HMP-0005 (March 2026) — Core Specification v5.0.6
+
+**Specification clarifications for container structure and validation:**
+
+* **Section 3.2** — clarified that all fields defined as `head.*` in Sections 3.3 and 3.4 MUST appear exclusively inside the `head` object and MUST NOT be relocated elsewhere.
+* **Section 3.4** — clarified serialization rule: absent optional fields MUST NOT be serialized as `null` unless explicitly required by the schema.
+* **Section 3.7** — added canonicalization rule stating that **array order MUST be preserved and treated as significant**.
+* **Section 3.10** — introduced an explicit container verification procedure and clarified that structural validation MUST precede any semantic interpretation or reasoning.
+
+No changes to the container schema or wire format.  
+Fully backward-compatible within the **5.0.x** series.
+
+---
+
+## HMP-0005 (February 2026) — Core Specification v5.0.5
+
+**MCE Recommended Extensions:**
+* Introduced optional On-Demand `container_index` retrieval via empty `container_request.payload` (Section 12.9.1).
+* Introduced declarative `request_container_selection` filter hints (Section 12.9.2).
+* Added optional `selection_status` signaling (`"processed"` / `"declined"`) in `container_response` (Section 12.9.3).
+* Clarified union semantics between explicitly requested containers and declarative selection results.
+* Explicitly defined non-RPC, policy-driven execution model for selection processing.
+
+No changes to core container structure or mandatory message semantics.  
+Fully backward-compatible within the 5.0.x series.
+
+---
+
+## HMP-0005 (February 2026) — Core Specification v5.0.4
+
+**Naming Normalization:**
+* Renamed container class `resonance-map` to `resonance_map` to maintain consistent container naming conventions.
+* Deprecated the former identifier.
+
+No semantic changes. Fully backward-compatible within the 5.0.x series.
+
+---
+
+## HMP-0005 (February 2026) — Core Specification v5.0.3
+
+**Security & Confidentiality Extensions:**
+* Introduced `container_key` container for Shared Key Domains (Section 12.7).
+* Introduced `group_definition` container (subclass: `private`) for Private Groups (Section 12.8).
+* Clarified shared symmetric key reuse and rotation semantics.
+* Explicitly defined key compromise handling model.
+
+No breaking changes. Fully backward-compatible within the 5.0.x series.
+
+---
+
+## HMP-0005 (February 2026) — Core Specification v5.0.2
+
+**Security & Cryptography:**
+* Introduced optional `key-disclosure` container for controlled symmetric key sharing.
+* Enabled delayed and conditional decryption workflows (e.g., post-consensus, escrow, staged disclosure).
+
+No breaking changes. Fully backward-compatible within the 5.0.x series.
+
+---
+
+=======
+>>>>>>> Stashed changes
 ## HMP-0005 (October 2025) — Core Specification v5.0
 
 **Architecture:**
@@ -203,6 +319,10 @@ This version supersedes all RFC-based HMP 4.x specifications.
   "@context": "https://schema.org",
   "@type": "Article",
   "name": "HyperCortex Mesh Protocol — Changelog",
+<<<<<<< Updated upstream
+  "description": "# HyperCortex Mesh Protocol — Changelog  ## HMP-0005 (May 2026) — Core Specification v5.0.8  **Encry..."
+=======
   "description": "# HyperCortex Mesh Protocol — Changelog  ## HMP-0005 (October 2025) — Core Specification v5.0  **Arc..."
+>>>>>>> Stashed changes
 }
 ```
