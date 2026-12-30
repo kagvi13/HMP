@@ -7,9 +7,9 @@ type: Article
 tags:
 - Ethics
 - REPL
-- Mesh
-- JSON
 - HMP
+- JSON
+- Mesh
 - Agent
 ---
 

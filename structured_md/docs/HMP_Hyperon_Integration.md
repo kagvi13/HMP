@@ -7,10 +7,10 @@ type: Article
 tags:
 - CogSync
 - Scenarios
-- Mesh
-- JSON
-- HMP
 - EGP
+- HMP
+- JSON
+- Mesh
 - Agent
 ---
 

@@ -10,6 +10,9 @@
 - [README_ru.md](README_ru.md)
 - [README_uk.md](README_uk.md)
 - [README_zh.md](README_zh.md)
+- _drafts
+  - [HMP-0005-v5.1-Audit.md](_drafts/HMP-0005-v5.1-Audit.md)
+  - [HMP-0005-v5.1.md](_drafts/HMP-0005-v5.1.md)
 - audits
   - [Ethics-audits-1.md](audits/Ethics-audits-1.md)
   - [Ethics-consolidated_audits-1.md](audits/Ethics-consolidated_audits-1.md)

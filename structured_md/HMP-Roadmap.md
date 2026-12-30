@@ -5,12 +5,12 @@ description: '## 🔍 Overview  This roadmap outlines the key stages of developm
   multiple advanced AI models (Copilot, Claude, G...'
 type: Article
 tags:
-- Ethics
 - CogSync
-- Mesh
-- JSON
-- HMP
+- Ethics
 - EGP
+- HMP
+- JSON
+- Mesh
 - Agent
 ---
 

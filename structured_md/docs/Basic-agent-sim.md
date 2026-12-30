@@ -4,14 +4,14 @@ description: 'В HMP-протоколе предусмотрены два тип
   Роль                    | Инициатор мышления | Основной "ум"  | | ---- | ----------------------------...'
 type: Article
 tags:
+- Agent
 - CogSync
+- EGP
 - REPL
+- HMP
 - Mesh
 - MeshConsensus
-- HMP
-- EGP
 - GMP
-- Agent
 ---
 
 

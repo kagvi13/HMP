@@ -6,9 +6,9 @@ description: 'Документ описывает **базовый API когн�
 type: Article
 tags:
 - REPL
-- Mesh
-- JSON
 - HMP
+- JSON
+- Mesh
 - Agent
 ---
 

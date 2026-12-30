@@ -7,10 +7,10 @@ type: Article
 tags:
 - CShell
 - REPL
-- Mesh
+- HMP
 - CCore
 - JSON
-- HMP
+- Mesh
 - Agent
 ---
 

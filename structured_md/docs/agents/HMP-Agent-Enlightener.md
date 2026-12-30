@@ -7,8 +7,8 @@ type: Article
 tags:
 - Ethics
 - REPL
-- Mesh
 - HMP
+- Mesh
 - Agent
 ---
 

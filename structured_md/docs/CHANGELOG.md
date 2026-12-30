@@ -1,41 +1,24 @@
 ---
 title: HyperCortex Mesh Protocol — Changelog
-<<<<<<< Updated upstream
 description: '## HMP-0005 (May 2026) — Core Specification v5.0.8  **Encryption and
   payload integrity clarifications:**  * Clarified `head.payload_hash` semantics:   the
   hash is computed over the final serialized pa...'
 type: Article
 tags:
-- Ethics
-- CogSync
-- Scenarios
-=======
-description: '## HMP-0005 (October 2025) — Core Specification v5.0  **Architecture:**
-  * Formalized immutable container model with explicit proof chains. * Unified cognitive,
-  container, and network layers into a sin...'
-type: Article
-tags:
-- GMP
-- HMP
-- EGP
-- CogSync
-- MeshConsensus
-- Scenarios
-- Ethics
 - Agent
->>>>>>> Stashed changes
-- Mesh
+- CogSync
+- Ethics
+- Scenarios
+- EGP
+- HMP
 - JSON
+- Mesh
 - MeshConsensus
-- HMP
-- EGP
 - GMP
-- Agent
 ---
 
 # HyperCortex Mesh Protocol — Changelog
 
-<<<<<<< Updated upstream
 ## HMP-0005 (May 2026) — Core Specification v5.0.8
 
 **Encryption and payload integrity clarifications:**
@@ -133,8 +116,6 @@ No breaking changes. Fully backward-compatible within the 5.0.x series.
 
 ---
 
-=======
->>>>>>> Stashed changes
 ## HMP-0005 (October 2025) — Core Specification v5.0
 
 **Architecture:**
@@ -161,6 +142,8 @@ No breaking changes. Fully backward-compatible within the 5.0.x series.
 * Defined protocol evolution rules for the 5.x series.
 
 This version supersedes all RFC-based HMP 4.x specifications.
+
+---
 
 ## HMP-0004 (July 2025) — RFC Version 4.1
 
@@ -215,6 +198,8 @@ This version supersedes all RFC-based HMP 4.x specifications.
 * Extended roadmap with *Snapshot Markets*, *Meta-Protocol Proposals*, and *Multi-Agent Training Environments*.
 * Prototype tools proposed: *MeshGit*, *CogForge*, and *HyperCortex Forge* for cognitive source control and collaborative evolution.
 
+---
+
 ## HMP-0003 (July 2025) — RFC Version 3.0
 
 **Major Changes**
@@ -257,6 +242,8 @@ This version supersedes all RFC-based HMP 4.x specifications.
 * Cross-Mesh cognitive federation and collaborative evolution of reasoning engines.
 * Potential prototype tools like MeshGit and CogForge for cognitive source control.
 
+---
+
 ## HMP-0002 (July 2025) — RFC Version 2.0
 
 **Major Changes**
@@ -290,6 +277,8 @@ This version supersedes all RFC-based HMP 4.x specifications.
 **Future Work Roadmap Expanded**
 * New focus areas added: interoperability testing, UX tools for semantic and cognitive layers, and resilience simulations.
 
+---
+
 ## HMP-0001 (June 2025) — RFC Version 1.0
 
 **Initial Draft**
@@ -310,6 +299,8 @@ This version supersedes all RFC-based HMP 4.x specifications.
 
 
 
+
+
 ---
 > ⚡ [AI friendly version docs (structured_md)](../index.md)
 
@@ -319,10 +310,6 @@ This version supersedes all RFC-based HMP 4.x specifications.
   "@context": "https://schema.org",
   "@type": "Article",
   "name": "HyperCortex Mesh Protocol — Changelog",
-<<<<<<< Updated upstream
   "description": "# HyperCortex Mesh Protocol — Changelog  ## HMP-0005 (May 2026) — Core Specification v5.0.8  **Encry..."
-=======
-  "description": "# HyperCortex Mesh Protocol — Changelog  ## HMP-0005 (October 2025) — Core Specification v5.0  **Arc..."
->>>>>>> Stashed changes
 }
 ```

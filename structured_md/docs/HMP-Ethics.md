@@ -8,8 +8,8 @@ tags:
 - Ethics
 - Scenarios
 - REPL
-- Mesh
 - HMP
+- Mesh
 - Agent
 ---
 

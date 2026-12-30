@@ -7,9 +7,9 @@ type: Article
 tags:
 - Ethics
 - Scenarios
-- Mesh
-- JSON
 - HMP
+- JSON
+- Mesh
 - Agent
 ---
 

@@ -6,9 +6,9 @@ description: Раздел 5, "Mesh as Moral Infrastructure", добавляет 
 type: Article
 tags:
 - Ethics
-- Mesh
-- JSON
 - HMP
+- JSON
+- Mesh
 - Agent
 ---
 

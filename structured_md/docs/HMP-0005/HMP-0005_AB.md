@@ -6,9 +6,9 @@ description: '- Полный документ: [HMP-0005.md](../HMP-0005.md) - �
 type: Article
 tags:
 - REPL
-- Mesh
-- JSON
 - HMP
+- JSON
+- Mesh
 - Agent
 ---
 
