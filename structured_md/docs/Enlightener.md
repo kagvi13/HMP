@@ -5,13 +5,13 @@ description: '**Enlightener** — логический компонент HMP-у
   работать как отдельный агент или как расширение [`C...'
 type: Article
 tags:
-- EGP
-- Mesh
-- HMP
 - Ethics
+- Mesh
+- MeshConsensus
+- HMP
 - Agent
 - JSON
-- MeshConsensus
+- EGP
 ---
 
 # Enlightener Agent
