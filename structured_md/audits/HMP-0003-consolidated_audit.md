@@ -5,14 +5,14 @@ description: Сводный аудит предложений по улучше�
   Документ реорганизован по ключ...
 type: Article
 tags:
-- Ethics
 - CogSync
-- Mesh
-- MeshConsensus
-- HMP
 - Agent
-- JSON
+- Ethics
+- Mesh
 - EGP
+- MeshConsensus
+- JSON
+- HMP
 ---
 
 # HMP-0003 Consolidated Audit Report
