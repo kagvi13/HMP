@@ -7,8 +7,8 @@ type: Article
 tags:
 - Agent
 - JSON
-- HMP
 - REPL
+- HMP
 ---
 
 ## AIKO-AI.SU ACTIVE

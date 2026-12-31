@@ -5,12 +5,12 @@ description: '## In Brief  [ANP (Agent Network Protocol)](https://github.com/age
   proto...'
 type: Article
 tags:
-- Ethics
-- HMP
-- JSON
 - Mesh
-- Agent
 - Scenarios
+- HMP
+- Agent
+- JSON
+- Ethics
 ---
 
 # HMP as an Implementation of the Application Layer in ANP

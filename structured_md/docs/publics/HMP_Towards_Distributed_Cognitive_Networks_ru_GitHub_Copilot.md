@@ -6,12 +6,12 @@ description: '* [Аннотация](#аннотация) * [1. Введение
 type: Article
 tags:
 - CShell
+- REPL
+- CCore
 - HMP
+- Agent
 - JSON
 - Mesh
-- Agent
-- CCore
-- REPL
 ---
 
 title: "Протокол HyperCortex Mesh: К распределённым когнитивным сетям"
